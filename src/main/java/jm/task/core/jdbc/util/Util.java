@@ -10,6 +10,7 @@ import org.hibernate.cfg.Configuration;
 import org.hibernate.service.ServiceRegistry;
 import jm.task.core.jdbc.model.User; 
 
+
 public class Util {
     private static final String URL = "jdbc:mysql://localhost:3306/users_base?useSSL=false&serverTimezone=UTC";
     private static final String USER = "root";
